@@ -1,17 +1,14 @@
-# Udacity-AWS--AWS-ML-Fundamentals-Nanodegree--Project-Handwritten-Digits-Classifier-with-PyTorch-
-
-PyTorch MNIST handwritten digits classifier project for the Udacity / AWS AI & ML Scholarship AWS Machine Learning Fundamentals Nanodegree, including Jupyter notebook training/tuning and saved model checkpoints.
-
-# Developing a Handwritten Digits Classifier with PyTorch
+# Udacity AWS AI ML Scholarship Program <br> AWS Machine Learning Fundamentals Nanodegree
+# Project: Developing a Handwritten Digits Classifier with PyTorch
 
 A project submission for the **Udacity / AWS AI & ML Scholarship Program — AWS Machine Learning Fundamentals Nanodegree**, focused on training, tuning, and evaluating a PyTorch neural network to classify handwritten digits on the MNIST dataset.
 
 ## Project Structure
 
-Based on the contents of `Developing-a-Handwritten-Digits-Classifier-with-PyTorch-master/`:
+Based on the contents of `Project_Developing a Handwritten Digits Classifier with PyTorch master/` in the repository:
 
 ```text
-Developing-a-Handwritten-Digits-Classifier-with-PyTorch-master/
+Project_Developing a Handwritten Digits Classifier with PyTorch master/
 ├── MNIST_Handwritten_Digits-STARTER.ipynb
 ├── README.md
 ├── handwritten_digit_classifier_with_PyTorch.pth
@@ -38,11 +35,11 @@ Developing-a-Handwritten-Digits-Classifier-with-PyTorch-master/
 
 ## Getting Started
 
-1. **Extract and enter the project folder**
-   Unzip `4462191-developing-a-handwritten-digits-classifier-with-pytorch.zip` and navigate into the project directory:
+1. **Access the project folder in the repository**
+   Browse or clone the repository and open `Project_Developing a Handwritten Digits Classifier with PyTorch master`:
    ```bash
-   unzip 4462191-developing-a-handwritten-digits-classifier-with-pytorch.zip
-   cd Developing-a-Handwritten-Digits-Classifier-with-PyTorch-master
+   git clone [https://github.com/hasiniliyanawadu/Udacity-AWS--AWS-ML-Fundamentals-Nanodegree--Project-Handwritten-Digits-Classifier-with-PyTorch-.git](https://github.com/hasiniliyanawadu/Udacity-AWS--AWS-ML-Fundamentals-Nanodegree--Project-Handwritten-Digits-Classifier-with-PyTorch-.git)
+   cd "Udacity-AWS--AWS-ML-Fundamentals-Nanodegree--Project-Handwritten-Digits-Classifier-with-PyTorch-/Project_Developing a Handwritten Digits Classifier with PyTorch master"
    ```
 
 2. **Set up your Python environment and open the notebook**
@@ -60,11 +57,10 @@ git init
 git add .
 git commit -m "Add Handwritten Digits Classifier with PyTorch project"
 git branch -M main
-git remote add origin [https://github.com/hasiniliyanawadu/Udacity-AWS--AWS-ML-Fundamentals-Nanodegree--Project-Handwritten-Digits-Classifier-with-PyTorch.git](https://github.com/hasiniliyanawadu/Udacity-AWS--AWS-ML-Fundamentals-Nanodegree--Project-Handwritten-Digits-Classifier-with-PyTorch.git)
+git remote add origin [https://github.com/hasiniliyanawadu/Udacity-AWS--AWS-ML-Fundamentals-Nanodegree--Project-Handwritten-Digits-Classifier-with-PyTorch-.git](https://github.com/hasiniliyanawadu/Udacity-AWS--AWS-ML-Fundamentals-Nanodegree--Project-Handwritten-Digits-Classifier-with-PyTorch-.git)
 git push -u origin main
 ```
 
 ## Acknowledgments
 
 - **AWS AI & ML Scholarship Program** and **Udacity** (*AWS Machine Learning Fundamentals Nanodegree*) for the project starter notebook and guidelines.
-````
